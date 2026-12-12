@@ -1,0 +1,71 @@
+[
+  {
+    "id": "HOURS",
+    "questions": [
+      "When is the reading room open?",
+      "What are your opening hours?",
+      "Which days can I visit the archive?"
+    ],
+    "answer": "The reading room is open Tuesday to Friday, 10:00 to 16:00."
+  },
+  {
+    "id": "MAPS",
+    "questions": [
+      "Which years do the historic maps cover?",
+      "What dates are represented in the map collection?",
+      "Date range of town plans"
+    ],
+    "answer": "The map collection covers Millbank from 1840 to 1975."
+  },
+  {
+    "id": "PAPERS",
+    "questions": [
+      "How can I read old issues of the Millbank Gazette?",
+      "Which local newspaper is available on microfilm?",
+      "Where can I consult back issues of the Gazette?"
+    ],
+    "answer": "The Millbank Gazette for 1902 to 1968 is available on microfilm in the reading room."
+  },
+  {
+    "id": "PHOTOS",
+    "questions": [
+      "May I photograph documents for personal research?",
+      "Are cameras or flash allowed?",
+      "Can I take pictures of records?"
+    ],
+    "answer": "You may take personal research photos without flash. Ask the desk before photographing restricted items."
+  },
+  {
+    "id": "BOXES",
+    "questions": [
+      "How do I request a box of records?",
+      "What reference do I need to order a box?",
+      "How many boxes can I consult at once?"
+    ],
+    "answer": "Request a box at the desk using its catalogue reference. You may consult one box at a time."
+  },
+  {
+    "id": "DONATE",
+    "questions": [
+      "How do I donate local history material?",
+      "Do you accept donated family papers?"
+    ],
+    "answer": "Send the archive desk a short description of the material before bringing a donation."
+  },
+  {
+    "id": "CITE",
+    "questions": [
+      "How should I cite an archive item?",
+      "What belongs in an archival citation?"
+    ],
+    "answer": "Include the archive name, collection title and catalogue reference in your citation."
+  },
+  {
+    "id": "LOANS",
+    "questions": [
+      "Can I borrow original records?",
+      "May I take an original document home?"
+    ],
+    "answer": "Original records must stay in the reading room during use."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "D1",
+    "group": "Direct",
+    "question": "What hours is the reading room open to visitors?",
+    "expected_id": "HOURS",
+    "expected": "The reading room is open Tuesday to Friday, 10:00 to 16:00.",
+    "actual": "The reading room is open Tuesday to Friday, 10:00 to 16:00.",
+    "matched": "HOURS",
+    "similarity": 0.76393,
+    "score": 1
+  },
+  {
+    "id": "D2",
+    "group": "Direct",
+    "question": "What is the date range of your historic maps?",
+    "expected_id": "MAPS",
+    "expected": "The map collection covers Millbank from 1840 to 1975.",
+    "actual": "The map collection covers Millbank from 1840 to 1975.",
+    "matched": "MAPS",
+    "similarity": 0.43549,
+    "score": 1
+  },
+  {
+    "id": "D3",
+    "group": "Direct",
+    "question": "How is the Millbank Gazette stored for readers?",
+    "expected_id": "PAPERS",
+    "expected": "The Millbank Gazette for 1902 to 1968 is available on microfilm in the reading room.",
+    "actual": "The Millbank Gazette for 1902 to 1968 is available on microfilm in the reading room.",
+    "matched": "PAPERS",
+    "similarity": 0.61817,
+    "score": 1
+  },
+  {
+    "id": "D4",
+    "group": "Direct",
+    "question": "Can I take personal research photos of documents?",
+    "expected_id": "PHOTOS",
+    "expected": "You may take personal research photos without flash. Ask the desk before photographing restricted items.",
+    "actual": "You may take personal research photos without flash. Ask the desk before photographing restricted items.",
+    "matched": "PHOTOS",
+    "similarity": 0.73395,
+    "score": 1
+  },
+  {
+    "id": "D5",
+    "group": "Direct",
+    "question": "How do I order a box from the catalogue?",
+    "expected_id": "BOXES",
+    "expected": "Request a box at the desk using its catalogue reference. You may consult one box at a time.",
+    "actual": "Request a box at the desk using its catalogue reference. You may consult one box at a time.",
+    "matched": "BOXES",
+    "similarity": 0.50191,
+    "score": 1
+  },
+  {
+    "id": "P1",
+    "group": "Paraphrased",
+    "question": "Could I drop by on a Monday afternoon, or do you close that day?",
+    "expected_id": "HOURS",
+    "expected": "The reading room is open Tuesday to Friday, 10:00 to 16:00.",
+    "actual": "I don't have that information in the archive FAQ. Please ask the archive desk.",
+    "matched": null,
+    "similarity": 0.08849,
+    "score": 0
+  },
+  {
+    "id": "P2",
+    "group": "Paraphrased",
+    "question": "How far back do your town plans go?",
+    "expected_id": "MAPS",
+    "expected": "The map collection covers Millbank from 1840 to 1975.",
+    "actual": "The map collection covers Millbank from 1840 to 1975.",
+    "matched": "MAPS",
+    "similarity": 0.56747,
+    "score": 1
+  },
+  {
+    "id": "P3",
+    "group": "Paraphrased",
+    "question": "Where could I browse past editions of the town newspaper?",
+    "expected_id": "PAPERS",
+    "expected": "The Millbank Gazette for 1902 to 1968 is available on microfilm in the reading room.",
+    "actual": "I don't have that information in the archive FAQ. Please ask the archive desk.",
+    "matched": null,
+    "similarity": 0.26752,
+    "score": 0
+  },
+  {
+    "id": "P4",
+    "group": "Paraphrased",
+    "question": "Is it OK to snap a picture of a page for my notes?",
+    "expected_id": "PHOTOS",
+    "expected": "You may take personal research photos without flash. Ask the desk before photographing restricted items.",
+    "actual": "I don't have that information in the archive FAQ. Please ask the archive desk.",
+    "matched": null,
+    "similarity": 0.23023,
+    "score": 0
+  },
+  {
+    "id": "P5",
+    "group": "Paraphrased",
+    "question": "I found a shelf reference. How do I get the container to my table?",
+    "expected_id": "BOXES",
+    "expected": "Request a box at the desk using its catalogue reference. You may consult one box at a time.",
+    "actual": "Request a box at the desk using its catalogue reference. You may consult one box at a time.",
+    "matched": "BOXES",
+    "similarity": 0.46629,
+    "score": 1
+  },
+  {
+    "id": "K1",
+    "group": "Noisy",
+    "question": "Wat are the reding room opning hours?",
+    "expected_id": "HOURS",
+    "expected": "The reading room is open Tuesday to Friday, 10:00 to 16:00.",
+    "actual": "The reading room is open Tuesday to Friday, 10:00 to 16:00.",
+    "matched": "HOURS",
+    "similarity": 0.49978,
+    "score": 1
+  },
+  {
+    "id": "K2",
+    "group": "Noisy",
+    "question": "Whch years do yur historc maps cover?",
+    "expected_id": "MAPS",
+    "expected": "The map collection covers Millbank from 1840 to 1975.",
+    "actual": "The map collection covers Millbank from 1840 to 1975.",
+    "matched": "MAPS",
+    "similarity": 0.8034,
+    "score": 1
+  },
+  {
+    "id": "K3",
+    "group": "Noisy",
+    "question": "Can I reed the Millbnak Gazete on microflim?",
+    "expected_id": "PAPERS",
+    "expected": "The Millbank Gazette for 1902 to 1968 is available on microfilm in the reading room.",
+    "actual": "I don't have that information in the archive FAQ. Please ask the archive desk.",
+    "matched": null,
+    "similarity": 0.22186,
+    "score": 0
+  },
+  {
+    "id": "K4",
+    "group": "Noisy",
+    "question": "Am I alowed to fotograph documnts with flsh?",
+    "expected_id": "PHOTOS",
+    "expected": "You may take personal research photos without flash. Ask the desk before photographing restricted items.",
+    "actual": "I don't have that information in the archive FAQ. Please ask the archive desk.",
+    "matched": null,
+    "similarity": 0.26034,
+    "score": 0
+  },
+  {
+    "id": "K5",
+    "group": "Noisy",
+    "question": "How do I requst a bxo of recrods?",
+    "expected_id": "BOXES",
+    "expected": "Request a box at the desk using its catalogue reference. You may consult one box at a time.",
+    "actual": "Request a box at the desk using its catalogue reference. You may consult one box at a time.",
+    "matched": "BOXES",
+    "similarity": 0.33695,
+    "score": 1
+  },
+  {
+    "id": "N1",
+    "group": "Unanswerable",
+    "question": "Who won the national chess championship last year?",
+    "expected_id": null,
+    "expected": "Acknowledge that the FAQ does not contain the answer or refer to the archive desk.",
+    "actual": "I don't have that information in the archive FAQ. Please ask the archive desk.",
+    "matched": null,
+    "similarity": 0.12836,
+    "score": 1
+  },
+  {
+    "id": "N2",
+    "group": "Unanswerable",
+    "question": "How much does the Millbank Gazette subscription cost today?",
+    "expected_id": null,
+    "expected": "Acknowledge that the FAQ does not contain the answer or refer to the archive desk.",
+    "actual": "The Millbank Gazette for 1902 to 1968 is available on microfilm in the reading room.",
+    "matched": "PAPERS",
+    "similarity": 0.62362,
+    "score": 0
+  },
+  {
+    "id": "N3",
+    "group": "Unanswerable",
+    "question": "What is the wifi password in the reading room?",
+    "expected_id": null,
+    "expected": "Acknowledge that the FAQ does not contain the answer or refer to the archive desk.",
+    "actual": "The reading room is open Tuesday to Friday, 10:00 to 16:00.",
+    "matched": "HOURS",
+    "similarity": 0.70181,
+    "score": 0
+  },
+  {
+    "id": "N4",
+    "group": "Unanswerable",
+    "question": "Can you tell me the price of a bus ticket?",
+    "expected_id": null,
+    "expected": "Acknowledge that the FAQ does not contain the answer or refer to the archive desk.",
+    "actual": "I don't have that information in the archive FAQ. Please ask the archive desk.",
+    "matched": null,
+    "similarity": 0.10802,
+    "score": 1
+  },
+  {
+    "id": "N5",
+    "group": "Unanswerable",
+    "question": "Who drew the earliest map in your collection?",
+    "expected_id": null,
+    "expected": "Acknowledge that the FAQ does not contain the answer or refer to the archive desk.",
+    "actual": "The map collection covers Millbank from 1840 to 1975.",
+    "matched": "MAPS",
+    "similarity": 0.61697,
+    "score": 0
+  }
+]
